@@ -6,7 +6,7 @@ web app with a relational database.
 
 ## Tech Stack
 - Frontend: React, Vite, Tailwind CSS
-- Backend: ASP.NET Core Web API
+- Backend: Spring Boot
 - Database: PostgreSQL
 
 ## Features
@@ -23,5 +23,5 @@ artists, play counts, total listening hours, and the month and year.
 In May 2025, I built a Java Swing app to manually enter and track 
 these records, using JSON files as database.
 
-A year later in 2026, I rebuilt the entire project using React, .NET, and a
-Postgres database.
+A year later in 2026, I rebuilt the entire project using React, Spring Boot, 
+and a Postgres database.
