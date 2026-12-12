@@ -5,7 +5,7 @@ listen to each month. It replaces my older Java Swing app, rebuilt as a
 web app with a relational database.
 
 ## Tech Stack
-- Frontend: React, Vite, Tailwind CSS
+- Frontend: React, Tailwind CSS
 - Backend: ASP.NET Core Web API
 - Database: PostgreSQL
 
