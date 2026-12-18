@@ -6,7 +6,7 @@ web app with a relational database.
 
 ## Tech Stack
 - Frontend: React, Tailwind CSS
-- Backend: Express.js
+- Backend: Express.js, Drizzle ORM
 - Database: PostgreSQL
 
 ## Features
